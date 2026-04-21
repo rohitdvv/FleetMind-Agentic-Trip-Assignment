@@ -1,0 +1,19 @@
+# Pins are intentionally loose: built against Python 3.14 where many
+# scientific wheels don't yet have stable 3.14 builds.
+fastapi
+uvicorn[standard]
+streamlit
+openai
+faker
+pydantic
+requests
+pandas
+plotly
+python-dotenv
+numpy
+streamlit-mic-recorder  # browser Web Speech API for the Ask tab voice input
+
+# Optional: semantic ranker stack. If wheels aren't available for your Python
+# version, comment these out — the agent falls back to keyword skill match.
+# sentence-transformers
+# faiss-cpu
